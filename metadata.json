@@ -1,0 +1,7 @@
+{
+  "name": "Jinubify Real Estate",
+  "description": "A modern, AI-powered real estate platform featuring smart recommendations, property listings, and dashboard management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
